@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ui.fragment.nav.HomeFragment">
+    <include
+        layout="@layout/header_home"
+        android:id="@+id/header_title"
+        />
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:id="@+id/scrollView"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header_title">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <include layout="@layout/top_home"/>
+            <include layout="@layout/icon_home"/>
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/sayuran"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:overScrollMode="never"
+                android:paddingStart="40dp"
+                android:paddingEnd="40dp" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Produk Unggulan"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                />
+            <include layout="@layout/product_general"/>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                android:background="@color/lightGray_50"
+                android:layout_marginVertical="7dp"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Produk Umum"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginBottom="6dp"
+                android:textStyle="bold"
+                />
+            <include layout="@layout/produk_japri" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

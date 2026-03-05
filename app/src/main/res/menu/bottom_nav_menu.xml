@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/nav_store"
+        android:icon="@drawable/bag"
+        android:title="Toko Ku" />
+    <item
+        android:id="@+id/nav_shop"
+        android:icon="@drawable/video"
+        android:title="Video" />
+    <item
+        android:id="@+id/nav_pesanan"
+        android:icon="@drawable/pesanan"
+        android:title="Pesanan" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/user"
+        android:title="Profile" />
+</menu>

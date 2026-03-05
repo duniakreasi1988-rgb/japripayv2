@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "435866209586",
+    "project_id": "japri-pay-final",
+    "storage_bucket": "japri-pay-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:435866209586:android:440423c69ae5d0aac7db2b",
+        "android_client_info": {
+          "package_name": "com.japri.pay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDquwStSE-xRyci_BA_NqUqe3jREP2EOTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

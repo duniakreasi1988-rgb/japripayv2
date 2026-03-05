@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/bg_modal">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Input Nomor Resi"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/invoice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Invoice: -" />
+
+    <TextView
+        android:id="@+id/courier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Kurir: -" />
+
+    <EditText
+        android:id="@+id/input_resi"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:autofillHints=""
+        android:layout_marginTop="12dp"
+        android:paddingHorizontal="8dp"
+        android:privateImeOptions="nm"
+        android:background="@drawable/bg_card"
+        android:hint="Nomor resi"
+        android:inputType="text" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:text="Batal"
+            android:textColor="@color/red"
+            app:backgroundTint="@null"
+            android:background="@drawable/btn_pink"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:text="Simpan"
+            android:textColor="@color/white"
+            app:backgroundTint="@null"
+            android:background="@drawable/btn_gradient"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

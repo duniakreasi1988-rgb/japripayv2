@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="33dp"
+    android:height="32dp"
+    android:viewportWidth="33"
+    android:viewportHeight="32">
+    <path
+        android:pathData="M8.88 4C8.34 4 7.83 4.21 7.46 4.59 7.1 4.96 6.88 5.47 6.88 6v20c0 0.53 0.2 1.04 0.58 1.41C7.84 27.8 8.34 28 8.88 28h16c0.53 0 1.03-0.21 1.4-0.59 0.38-0.37 0.6-0.88 0.6-1.41V6c0-0.53-0.22-1.04-0.6-1.41C25.92 4.2 25.42 4 24.89 4h-16Zm0-2h16c1.06 0 2.07 0.42 2.82 1.17S28.88 4.94 28.88 6v20c0 1.06-0.43 2.08-1.18 2.83S25.94 30 24.88 30h-16c-1.07 0-2.08-0.42-2.83-1.17S4.88 27.06 4.88 26V6c0-1.06 0.42-2.08 1.17-2.83S7.8 2 8.88 2Zm4 4h8c0.26 0 0.51 0.1 0.7 0.3 0.19 0.18 0.3 0.43 0.3 0.7 0 0.27-0.11 0.52-0.3 0.7C21.4 7.9 21.14 8 20.88 8h-8c-0.27 0-0.52-0.1-0.71-0.3-0.19-0.18-0.3-0.43-0.3-0.7 0-0.27 0.11-0.52 0.3-0.7 0.19-0.2 0.44-0.3 0.7-0.3Zm4 20c-0.54 0-1.04-0.21-1.42-0.59-0.37-0.37-0.59-0.88-0.59-1.41 0-0.53 0.22-1.04 0.6-1.41 0.37-0.38 0.87-0.59 1.4-0.59 0.54 0 1.04 0.21 1.42 0.59 0.37 0.37 0.59 0.88 0.59 1.41 0 0.53-0.22 1.04-0.6 1.41-0.37 0.38-0.87 0.59-1.4 0.59Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="8.88"
+                android:startY="9.77"
+                android:endX="27.14"
+                android:endY="25.77">
+                <item
+                    android:color="#FF3332CB"
+                    android:offset="0"/>
+                <item
+                    android:color="#FF8585CF"
+                    android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
